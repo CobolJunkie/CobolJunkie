@@ -1,19 +1,20 @@
 # Hi, I'm CobolJunkie
 
-I'm an IT consultant and software builder focused on developer tools, automation, and AI-assisted workflows. I care about resilient software, clear interfaces, and making complex systems easier to use.
+I'm a software engineer and IT consultant specializing in Conversational AI, LLM integration, and agentic AI systems. I translate complex requirements into robust, production-minded technical solutions.
 
 ## Current focus
 
 - [GitLab MCP](https://github.com/CobolJunkie/gitlab-mcp) — a multi-harness GitLab MCP server and shared Agent Skills for Codex, Claude Code, Cline, and Pi.
-- Learning in public through practical systems work—from C++ and C down to x86-64 assembly—and exploring the path into COBOL development.
+- Building and evaluating AI agents with tool use, API integrations, prompt orchestration, and context strategies.
+- Exploring local and hybrid LLM architectures with attention to data sovereignty, IP protection, cost, and operational trade-offs.
 
 ## I enjoy working on
 
-- Developer experience and workflow automation
-- API integrations and tooling
-- Systems programming and understanding software from the lowest useful layer upward
-- Thoughtful software design and reliable systems
-- Practical uses of LLMs in software development
+- Conversational AI, LLM integration, and agent orchestration
+- Node.js, JavaScript/TypeScript, Java, REST APIs, and backend integration
+- Retrieval and search workflows with Elasticsearch, embeddings, and HNSWLib
+- Docker, Linux, Proxmox, GitLab, and self-hosted development environments
+- Technical consulting, solution design, and conversation design
 
 ## Approach
 
